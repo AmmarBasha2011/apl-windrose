@@ -1,0 +1,20 @@
+{
+  "name": "windrose",
+  "package": "windrose",
+  "version": "1.0.0",
+  "title": "مكتبة windrose للغة APL",
+  "description": "مكتبة windrose للغة APL. كلمات عربية للغة APL تلف حزمة windrose.",
+  "entry": "windrose_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "windrose"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "windrose"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-windrose"
+}
